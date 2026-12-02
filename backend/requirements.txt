@@ -19,3 +19,4 @@ httpx>=0.27.0
 # Optional GCP Cloud Storage:
 # pip install google-cloud-storage psycopg2-binary
 psycopg2-binary>=2.9.9
+psycopg[binary]>=3.2.3
